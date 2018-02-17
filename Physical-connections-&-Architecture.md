@@ -9,7 +9,7 @@ In order to learn a little bit more about GPIO ports in Raspberry PI you could v
 * [GPIO Ports RaspberryPI](https://pinout.xyz/pinout/pin13_gpio27)
 
 Regarding the physical installation of AlkAlarm system, the idea is try to cover your home sites with 433Mhz generic sensors (PIR, doors, hum, etc..) and connect them to the AlkAlarm System in order to be detected by the Raspberry with Alkalarm software installed.
-For instance, you could draw your house and the collocation of them keeping in mind that maybe 12-15m of distances will be far enough to be detected by the receptor:
+For instance, you could draw your house and the collocation of them keeping in mind that maybe 12-15m of distance will be far enough to be detected by the receptor.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSxzg6OLGbyxjXxP54MMr0po0rcLLyttqWdab0hZ7DrKF-3bMumbGBElMCV9V051x_aeB14hpGYq7LA/pub?w=480&h=360)
 
