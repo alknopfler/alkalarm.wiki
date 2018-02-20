@@ -1,5 +1,3 @@
-Welcome to the alkalarm wiki!
-
 # Welcome to the alkalarm wiki!
 
 **AlkAlarm** is a open source project created to get ready a home Alarm System in few minutes. In the market you will buy a home system alarm based on 433Mhz sensors and using GSM modules to send the notifications like: 
