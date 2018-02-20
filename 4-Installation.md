@@ -45,7 +45,7 @@ The script will cover the next steps:
 3. Copy the python script and the binary
 4. Installing the web server and copy the binary to the project directory
 5. Installing the alarm binary and copy it to hte project directory
-6. Configure the SMTP account and password in order to send the notifications by email
+6. Configure the SMTP account and password in order to send the notifications by email. Also you have to configure the access password required in the webserver.
 7. Enabling the systemd services for all modules implicated
 8. Configure the log system.
 9. Starting all the services. After all steps, you should have access to:
