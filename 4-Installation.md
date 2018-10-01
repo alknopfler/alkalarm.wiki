@@ -55,5 +55,7 @@ The script will cover the next steps:
 
 
 After the installation the next resources will be available:
+
 **WebInterface**: `http://<localhost/ip/dns>/`
+
 **API server**: `http://<localhost/ip/dns>:8080/`
