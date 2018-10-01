@@ -50,5 +50,10 @@ The script will cover the next steps:
 8. Configure the log system.
 9. Starting all the services. After all steps, you should have access to:
 
-WebInterface: `http://<localhost/ip/dns>/`
-API server: `http://<localhost/ip/dns>:8080/`
+![](https://github.com/alknopfler/alkalarm/blob/master/installSH1.png?raw=true)
+![](https://github.com/alknopfler/alkalarm/blob/master/installSH2.png?raw=true)
+
+
+After the installation the next resources will be available:
+**WebInterface**: `http://<localhost/ip/dns>/`
+**API server**: `http://<localhost/ip/dns>:8080/`
