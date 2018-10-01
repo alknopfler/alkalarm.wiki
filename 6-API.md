@@ -22,6 +22,8 @@ The next table shows the operations available using the API:
 * The script is installed automatically with the installation phase and the route is: 
 `/opt/alkalarm/discoverCode`
 
+![](https://github.com/alknopfler/alkalarm/blob/master/discoverCode.png?raw=true)
+
 ## Operations
 * **Create Sensor**
    * **URL:** "/setup/sensor"
