@@ -15,6 +15,13 @@ The next table shows the operations available using the API:
 * Control:
    *TypeOf: "full|partial|inactive"
 
+## Script to detect sensor codes
+* Inside of the project there's an interactive script to discover 433Mhz codes to register new sensors into the system.
+* The output will be the payload to register new sensors/control to the system.
+* The script is able to register several sensors/controls at the same time.
+* The script is installed automatically with the installation phase and the route is: 
+`/opt/alkalarm/discoverCode`
+
 ## Operations
 * **Create Sensor**
    * **URL:** "/setup/sensor"
