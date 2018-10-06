@@ -99,6 +99,8 @@ This feature is also available on the webserver using the Setup -> Sensor -> Sca
    * **METHOD:** POST
    * **PAYLOAD:** `` 
 
+After the activation we've got 30 sec to avoid any sensor trigger in order to be able to go out home. During this period of time any event will be ignored and the global state will be inactive during this time. After that, the system will be armed and all the event will be processed.
+
 * **Activate part of the Alarm Sensors**
    * **URL:** "/activate/full"
    * **METHOD:** POST
