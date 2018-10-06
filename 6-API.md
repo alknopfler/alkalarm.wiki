@@ -16,6 +16,8 @@ The next table shows the operations available using the API:
    *TypeOf: "full|partial|inactive"
 
 ## Script to detect sensor codes
+This feature is also available on the webserver using the Setup -> Sensor -> Scan. But when you're using the api, it's better to use this script in order to discover the code that you have to use in the API call.
+
 * Inside of the project there's an interactive script to discover 433Mhz codes to register new sensors into the system.
 * The output will be the payload to register new sensors/control to the system.
 * The script is able to register several sensors/controls at the same time.
