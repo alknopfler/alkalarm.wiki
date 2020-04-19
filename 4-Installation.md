@@ -1,7 +1,11 @@
 ##  Clone Git Project
 You can clone the Git project with the following command:
 
-` git clone https://github.com/alknopfler/alkalarm.git`
+`git clone https://github.com/alknopfler/alkalarm.git`
+
+If you want oauth and alexa -> the release is 3.x.x but now is on testing internally
+If you want just the easy alarm environment -> the stable release is v.2.3.2 
+To use this release (git checkout v.2.3.2 once clone repo in your local)
 
 This will download the latest version of the project into a folder with the name alkalarm (you can define this folder as additional argument to the git clone e.g.: git clone <url> <folder>). This won't be the final installation location, so you can clone it, for example, in your home directory.
 
@@ -35,7 +39,7 @@ Into the main folder you could find:
 
 ## Installation process
 
-After clonning the project you could run the install.sh script:
+After clonning the project you could run the install.sh script **as root** (maybe using sudo -s):
 
 `@raspberrypi:~/alkalarm# ./install.sh`
 
