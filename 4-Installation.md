@@ -63,3 +63,12 @@ After the installation the next resources will be available:
 **WebInterface**: `http://<localhost/ip/dns>/`
 
 **API server**: `http://<localhost/ip/dns>:8080/`
+
+If you need to reinstall for some issues, you have to clear the previous installation doing:
+```
+systemctl stop alkalarm
+systemctl stop alkalarm-webserver
+rm -fr /opt/alkalarm
+rm -fr /var/log/alkalarm
+rm -fr /var/tmp/alkalarm
+```
